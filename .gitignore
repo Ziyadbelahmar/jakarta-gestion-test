@@ -1,0 +1,12 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+# Maven
+/target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
